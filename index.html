@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вакансии</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero -->
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">В КАКИХ ГОРОДАХ ЕСТЬ<br>ВАКАНСИИ</h1>
+        </div>
+    </div>
+
+    <!-- Calculator -->
+    <div class="container">
+        <div class="calculator-section">
+            <div class="calculator-content">
+                <h2 class="calculator-title">РАССЧИТАЙ СВОЮ <span class="red">ЗАРПЛАТУ</span></h2>
+                
+                <div class="input-row">
+                    <div class="input-group">
+                        <label class="input-label">Сколько часов ты будешь работать?</label>
+                        <input type="number" class="input-field" id="hoursInput" value="4" min="1" max="24">
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Сколько дней всего работал?</label>
+                        <input type="number" class="input-field" id="daysInput" value="15" min="1" max="31">
+                    </div>
+                </div>
+
+                <div class="result-section">
+                    <div class="result-amount" id="resultAmount">300 000 ₽</div>
+                    <div class="result-label">В месяц</div>
+                </div>
+
+                <button class="btn-red" onclick="scrollToCTA()">ПОДРОБНЕЕ ВАКАНСИИ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cities -->
+    <div class="cities-section">
+        <div class="container">
+            <h2 class="section-title">В КАКИХ ГОРОДАХ ЕСТЬ ВАКАНСИИ</h2>
+            
+            <ul class="city-list">
+                <li class="city-item" onclick="toggleItem(this)">
+                    <div class="city-header">
+                        <div class="city-icon">📍</div>
+                        <div class="city-name">1. Москва</div>
+                        <div class="city-arrow">▼</div>
+                    </div>
+                </li>
+
+                <li class="city-item" onclick="toggleItem(this)">
+                    <div class="city-header">
+                        <div class="city-icon">📍</div>
+                        <div class="city-name">2. Московская область</div>
+                        <div class="city-arrow">▼</div>
+                    </div>
+                    <div class="city-details">
+                        <div class="city-details-content">
+                            Электросталь, Ногинск, Павловский Посад, Лосино-Петровский, Балашиха, Железнодорожный, Щелково, Королев, Мытищи, Ивантеевка, Лобня, Долгопрудный, Зеленоград, Красногорск, Одинцово, Химки, Троицк, Апрелевка, Подольск, Видное, Люберцы, Жуковский
+                        </div>
+                    </div>
+                </li>
+
+                <li class="city-item" onclick="toggleItem(this)">
+                    <div class="city-header">
+                        <div class="city-icon">📍</div>
+                        <div class="city-name">3. Санкт-Петербург</div>
+                        <div class="city-arrow">▼</div>
+                    </div>
+                </li>
+
+                <li class="city-item" onclick="toggleItem(this)">
+                    <div class="city-header">
+                        <div class="city-icon">📍</div>
+                        <div class="city-name">4. Екатеринбург и область</div>
+                        <div class="city-arrow">▼</div>
+                    </div>
+                    <div class="city-details">
+                        <div class="city-details-content">
+                            Нижний Тагил и Первоуральск
+                        </div>
+                    </div>
+                </li>
+
+                <li class="city-item" onclick="toggleItem(this)">
+                    <div class="city-header">
+                        <div class="city-icon">📍</div>
+                        <div class="city-name">5. Ростов-на-Дону и область</div>
+                        <div class="city-arrow">▼</div>
+                    </div>
+                    <div class="city-details">
+                        <div class="city-details-content">
+                            Таганрог, Азов, Батайск
+                        </div>
+                    </div>
+                </li>
+
+                <li class="city-item" onclick="toggleItem(this)">
+                    <div class="city-header">
+                        <div class="city-icon">📍</div>
+                        <div class="city-name">6. Саратов и область</div>
+                        <div class="city-arrow">▼</div>
+                    </div>
+                    <div class="city-details">
+                        <div class="city-details-content">
+                            Энгельс, Балаково, Балашов
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="faq-section">
+        <div class="container">
+            <h2 class="section-title">ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</h2>
+            
+            <div class="faq-item" onclick="toggleItem(this)">
+                <div class="faq-header">
+                    <div class="faq-question">Какой график работы?</div>
+                    <div class="faq-arrow">▼</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Гибкий график работы - ты сам выбираешь удобное время. Можешь работать полный день или совмещать с другой работой.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleItem(this)">
+                <div class="faq-header">
+                    <div class="faq-question">Нужен ли опыт?</div>
+                    <div class="faq-arrow">▼</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Нет, опыт работы не требуется. Мы обучим всему необходимому. Главное - желание работать и зарабатывать.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleItem(this)">
+                <div class="faq-header">
+                    <div class="faq-question">Как быстро можно начать работать?</div>
+                    <div class="faq-arrow">▼</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        После отправки заявки с тобой свяжется наш менеджер в течение 24 часов. Обучение занимает 1-2 дня, и ты можешь приступать к работе.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleItem(this)">
+                <div class="faq-header">
+                    <div class="faq-question">Как производится оплата?</div>
+                    <div class="faq-arrow">▼</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Оплата производится еженедельно на банковскую карту. Чем больше работаешь, тем больше зарабатываешь.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleItem(this)">
+                <div class="faq-header">
+                    <div class="faq-question">Что нужно для работы?</div>
+                    <div class="faq-arrow">▼</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Нужен только смартфон или компьютер с интернетом. Всё остальное предоставим мы.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chart -->
+    <div class="chart-section">
+        <div class="container">
+            <h2 class="section-title">КАК РАСТЁТ ДОХОД НАШИХ СОТРУДНИКОВ</h2>
+            <p class="chart-subtitle">Средняя динамика роста дохода первые 6 месяцев работы</p>
+            
+            <div class="chart-container">
+                <svg class="chart-svg" viewBox="0 0 1000 200" preserveAspectRatio="none">
+                    <path class="chart-line" d="M 0,180 Q 166,160 333,130 T 666,80 T 1000,30" id="chartPath"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reviews -->
+    <div class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">ОТЗЫВЫ НАШИХ КАНДИДАТОВ</h2>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p class="review-text">
+                        "За 3 месяца работы я уже зарабатываю в 2 раза больше, чем на предыдущей работе. Гибкий график позволяет совмещать с учёбой. Отличная команда и поддержка!"
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar">А</div>
+                        <div>
+                            <div class="review-name">Александр Г.</div>
+                            <div class="review-location">Москва</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">
+                        "Пришел без опыта, но меня быстро обучили. Уже через неделю начал зарабатывать. Доход стабильно растёт. Рекомендую всем, кто хочет хороший заработок!"
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar">Д</div>
+                        <div>
+                            <div class="review-name">Дмитрий В.</div>
+                            <div class="review-location">Санкт-Петербург</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">
+                        "Работаю уже 5 месяцев. Доход превысил все мои ожидания. Самое главное - это честность и своевременные выплаты. Спасибо компании за возможность!"
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar">М</div>
+                        <div>
+                            <div class="review-name">Михаил П.</div>
+                            <div class="review-location">Екатеринбург</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">ГОТОВ НАЧАТЬ<br>ЗАРАБАТЫВАТЬ?</h2>
+            <p class="cta-subtitle">Напиши свой Telegram и мы свяжемся с тобой</p>
+            
+            <div class="form-container">
+                <form id="applicationForm" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <input type="text" class="form-input" name="telegram" placeholder="Твой Telegram (@username)" required>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="consent" required>
+                        <label for="consent">Нажимая кнопку, я соглашаюсь с политикой конфиденциальности и обработкой персональных данных</label>
+                    </div>
+                    
+                    <button type="submit" class="btn-red">📩 НАЧАТЬ ЗАРАБАТЫВАТЬ</button>
+                    
+                    <div class="success-message" id="successMsg">
+                        ✅ Заявка принята! Мы свяжемся с тобой в Telegram в ближайшее время.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
